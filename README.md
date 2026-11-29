@@ -96,11 +96,13 @@ La profesora repite la información mediante gestos, chat o grabaciones.
 
 
 🔄 Esquema del circuito comunicativo
-[Emisor] ➡️ [Canal] ➡️ [Receptor]
-[Receptor] ➡️ [Retroalimentación] ➡️ [Emisor]
+
+[Emisor] ➡️ [Canal] ➡️ [Receptor] [Receptor] ➡️ [Retroalimentación] ➡️ [Emisor]
+
 [Profesora → explica el contenido → Google Meet → estudiantes → responden, preguntas o escriben en el chat → profesora .]
 
 📝 Conclusión
+
 [En conclusión, el circuito comunicativo es fundamental para desarrollar una comunicación efectiva en las clases virtuales y en el contexto educativo. A través de los diferentes modelos de comunicación, comprendimos que el intercambio de información no solo depende de quien transmite el mensaje, sino también de los medios utilizados, la participación de los receptores y la retroalimentación. Además, identificamos que factores como los problemas de conexión, las distracciones y los mensajes poco claros pueden dificultar la comunicación.]
 
 📎 Evidencia visual
