@@ -109,6 +109,8 @@ Ejemplo:
 [En conclusión, el circuito comunicativo es fundamental para desarrollar una comunicación efectiva en las clases virtuales y en el contexto educativo. A través de los diferentes modelos de comunicación, comprendimos que el intercambio de información no solo depende de quien transmite el mensaje, sino también de los medios utilizados, la participación de los receptores y la retroalimentación. Además, identificamos que factores como los problemas de conexión, las distracciones y los mensajes poco claros pueden dificultar la comunicación.]
 
 📎 Evidencia visual
+
+
 <img width="670" height="445" alt="image" src="https://github.com/user-attachments/assets/cce7fdeb-9ea3-425e-8369-407dd9a225cd" />
 
 
