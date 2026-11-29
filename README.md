@@ -8,29 +8,13 @@ Plano comunicativo – Las Pumas Patrulleras
 Comprender y analizar los diferentes modelos de comunicación, y así aprender a identificar cómo se desarrolla el proceso comunicativo en las clases virtuales y en el contexto educativo. También ,  tiene como propósito reconocer los diferentes elementos que intervienen en el circuito comunicativo, los roles que desempeñan los participantes, los medios utilizados y las posibles barreras que pueden afectar la transmisión y comprensión de los mensajes, con el fin de fortalecer la comunicación y el aprendizaje colaborativo en las clases. 
 
 👥 Integrantes del grupo
-Nombre
-Rol en el grupo
-Correo / Contacto
-[Sadith Tejada ]
-[Capitana]
-[sadith.tejada@oteima.ac.pa]
-[Mitzela Aguirre]
-[Exploradoras]
-[mitzela.aguirre@oteima.ac.pa]
-[Zharick Espinosa]
-[Exploradoras]
-[zharick.espinosa@oteima.ac.pa]
-[Karla Quiróz]
-[Exploradoras]
-[karla.quiroz@oteima.ac.pa]
-
-
-[Yinelis Cortez]
-[Exploradoras]
-[yinelis.cortez@oteima.ac.pa]
-[Yelineth Bonilla]
-[Exploradoras]
-[yelineth.bonilla@oteima.ac.pa]
+Nombre Rol en el grupo Correo / Contacto
+[Sadith Tejada ][Capitana][sadith.tejada@oteima.ac.pa]
+[Mitzela Aguirre][Exploradoras][mitzela.aguirre@oteima.ac.pa]
+[Zharick Espinosa][Exploradoras][zharick.espinosa@oteima.ac.pa]
+[Karla Quiróz][Exploradoras][karla.quiroz@oteima.ac.pa]
+[Yinelis Cortez][Exploradoras][yinelis.cortez@oteima.ac.pa]
+[Yelineth Bonilla][Exploradoras][yelineth.bonilla@oteima.ac.pa]
 
 
 🔌 Exploración de modelos de comunicación
