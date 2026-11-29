@@ -100,6 +100,7 @@ La profesora repite la información mediante gestos, chat o grabaciones.
 [Emisor] ➡️ [Canal] ➡️ [Receptor] [Receptor] ➡️ [Retroalimentación] ➡️ [Emisor]
 
 Ejemplo: 
+
 [Profesora → explica el contenido → Google Meet → estudiantes → responden, preguntas o escriben en el chat → profesora .]
 
 📝 Conclusión
