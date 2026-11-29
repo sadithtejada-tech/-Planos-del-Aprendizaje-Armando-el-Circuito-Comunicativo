@@ -9,11 +9,17 @@ Comprender y analizar los diferentes modelos de comunicación, y así aprender a
 
 👥 Integrantes del grupo
 Nombre Rol en el grupo Correo / Contacto
+
 [Sadith Tejada ][Capitana][sadith.tejada@oteima.ac.pa]
+
 [Mitzela Aguirre][Exploradoras][mitzela.aguirre@oteima.ac.pa]
+
 [Zharick Espinosa][Exploradoras][zharick.espinosa@oteima.ac.pa]
+
 [Karla Quiróz][Exploradoras][karla.quiroz@oteima.ac.pa]
+
 [Yinelis Cortez][Exploradoras][yinelis.cortez@oteima.ac.pa]
+
 [Yelineth Bonilla][Exploradoras][yelineth.bonilla@oteima.ac.pa]
 
 
